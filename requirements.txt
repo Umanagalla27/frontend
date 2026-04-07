@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+mlflow
+dvc
+faiss-cpu
+evidently
+kfp
+axios
