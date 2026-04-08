@@ -1,0 +1,80 @@
+.markdown-container {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.markdown-container p {
+  margin-bottom: 12px;
+}
+
+.markdown-container p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-container pre {
+  margin: 12px 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.markdown-container code {
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.markdown-container pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+.markdown-container h1, 
+.markdown-container h2, 
+.markdown-container h3 {
+  margin: 16px 0 8px 0;
+  font-weight: 600;
+}
+
+.markdown-container ul, 
+.markdown-container ol {
+  margin-bottom: 12px;
+  padding-left: 24px;
+}
+
+.markdown-container li {
+  margin-bottom: 4px;
+}
+
+.markdown-container blockquote {
+  border-left: 4px solid var(--primary-color);
+  padding-left: 16px;
+  margin: 12px 0;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.markdown-container table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border-color);
+}
+
+.markdown-container th, 
+.markdown-container td {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.markdown-container th {
+  background-color: var(--bg-sidebar);
+  font-weight: 600;
+}

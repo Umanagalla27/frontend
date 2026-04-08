@@ -1,0 +1,80 @@
+.file-preview-card {
+  margin-top: 12px;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 400px;
+  box-shadow: var(--shadow-sm);
+}
+
+.preview-header {
+  padding: 10px 16px;
+  background-color: var(--bg-sidebar);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.preview-icon {
+  font-size: 1.2rem;
+}
+
+.preview-filename {
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.preview-body {
+  padding: 0;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100px;
+}
+
+.image-preview {
+  max-width: 100%;
+  max-height: 300px;
+  display: block;
+}
+
+.video-preview {
+  width: 100%;
+  max-height: 300px;
+}
+
+.pdf-placeholder, .generic-placeholder {
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  width: 100%;
+}
+
+.pdf-placeholder a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+.preview-footer {
+  padding: 8px 16px;
+  border-top: 1px solid var(--border-color);
+  text-align: right;
+}
+
+.download-link {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.download-link:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
